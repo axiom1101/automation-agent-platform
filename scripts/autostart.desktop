@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=AgentAutostart
+Comment=Distributed Data Collector Agent
+Exec=/opt/agent/scripts/autostart.sh
+Icon=
+Path=/opt/agent
+Terminal=true
+StartupNotify=false

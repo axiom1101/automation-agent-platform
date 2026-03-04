@@ -1,0 +1,7 @@
+undetected-chromedriver==3.5.4
+selenium==4.15.2
+selenium-wire==5.1.0
+webdriver-manager==4.0.1
+PyAutoGUI==0.9.54
+paramiko==3.3.1
+PyMySQL==1.1.0
